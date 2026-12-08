@@ -11,7 +11,7 @@ The units differ, so compare hours and features rather than headline prices. Per
 
 ## What Cutora does and does not do here
 We make Cutora AI (usecutora.com); this is context, not a ranking.
-- Cutora counts footage minutes: Lite and Creator 120 a month, Pro 300, Studio 600, at $19, $39, $79 and $149 a month.
+- Cutora counts footage minutes: Lite 90 a month, Creator 200, Pro 400, Studio 800, at $25, $49, $89 and $169 a month.
 - Exports are 1080 pixels on the short side, nothing above 1080p.
 - One person to camera; no seats or shared workspaces.
 - Trial: 10 minutes of video in total, no card.

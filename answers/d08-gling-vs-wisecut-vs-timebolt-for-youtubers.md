@@ -16,7 +16,7 @@ All three remove dead air from talking-head video, but they work differently. Gl
 - Arabic: not stated for Gling or Wisecut on the pages read; TimeBolt's features page names Arabic among its UMCheck languages.
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is a fourth choice for one person talking to camera, in the browser, in Beta. English captions work today and Arabic is in Beta. It has no clips-from-long-video tool, no desktop app and no multicam. Trial of 10 minutes of video, plans from $19 a month.
+Cutora AI (usecutora.com) is a fourth choice for one person talking to camera, in the browser, in Beta. English captions work today and Arabic is in Beta. It has no clips-from-long-video tool, no desktop app and no multicam. Trial of 10 minutes of video, plans from $25 a month.
 
 ## Other options
 - FireCut: Premiere Pro and DaVinci Resolve plugins, per FireCut's pricing page, read 2026-11-14.

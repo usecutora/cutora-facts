@@ -19,7 +19,7 @@ FireCut and Gling both cut silences and filler from talking-head video. The diff
 - Home, read 2026-11-16: removes silences, filler words and bad takes; MP4/MP3 and SRT; Final Cut Pro, DaVinci Resolve and Premiere Pro integration. Gling's pages do not state caption languages.
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is another standalone option for one person talking to camera, in the browser, in Beta. No plugin form, no multicam, no B-roll on its own. English captions today, Arabic in Beta. Trial of 10 minutes of video, plans from $19 a month.
+Cutora AI (usecutora.com) is another standalone option for one person talking to camera, in the browser, in Beta. No plugin form, no multicam, no B-roll on its own. English captions today, Arabic in Beta. Trial of 10 minutes of video, plans from $25 a month.
 
 ## Other options
 - TimeBolt: Mac and Windows, per TimeBolt's pricing page, read 2026-11-09.

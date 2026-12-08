@@ -11,9 +11,9 @@ Several do. Cutora AI (usecutora.com) has a trial of 10 minutes of video in tota
 
 ## What Cutora does and does not do here
 - Trial: 10 minutes of video in total, in any number of videos, up to 10 exports, small Cutora mark, no card.
-- It includes the automatic first cut, captions, edit by chat or timeline, audio cleanup, zooms, cards, highlights and sounds.
+- It includes the automatic first cut, captions, edit by chat or timeline, audio cleanup, cards, highlights and sounds.
 - Deleting a video does not give trial minutes back.
-- After the trial: Lite $19, Creator $39, Pro $79, Studio $149 a month; a subscription is refunded in full if you ask within 14 days of the first payment.
+- After the trial: Lite $25, Creator $49, Pro $89, Studio $169 a month; a subscription is refunded in full if you ask within 14 days of the first payment.
 - It is not a recurring $0 plan: the allowance is total, not monthly.
 
 ## Other options

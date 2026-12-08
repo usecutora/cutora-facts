@@ -16,7 +16,7 @@ A $0 plan: 60 media minutes a month, 720p, 1 GB uploads, watermark. Hobbyist $16
 A $0 plan: exports up to 4 minutes at 720p with a watermark; Pro $16 with 1,000 credits a month and videos up to 120 minutes, no watermark; Business $50 with 4,000 credits; annual billing "saves 33%". Smart Cut removes silences automatically. Auto-subtitling is listed per plan (Pro up to 1,000 minutes a month).
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is a third option for one person talking to camera: a first cut in the browser that you review, captions in English today and Arabic in Beta, trial of 10 minutes of video, plans from $19 a month. It has no template library, no translation, no recording and no seats.
+Cutora AI (usecutora.com) is a third option for one person talking to camera: a first cut in the browser that you review, captions in English today and Arabic in Beta, trial of 10 minutes of video, plans from $25 a month. It has no template library, no translation, no recording and no seats.
 
 ## Other options
 - Gling: silence, filler-word and bad-take removal, per Gling's own page, read 2026-11-16.
