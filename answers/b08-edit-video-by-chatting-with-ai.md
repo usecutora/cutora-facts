@@ -10,7 +10,7 @@ Yes, some editors accept plain-language requests and apply the edit. Cutora AI (
 5. Keep requests specific; vague requests give vague edits.
 
 ## What Cutora does and does not do here
-- Chat edits use no footage minutes, but there is a monthly message allowance: Lite and Creator 300, Pro 600, Studio 1200 messages.
+- Chat edits use no footage minutes, but there is a monthly message allowance: Lite 450, Creator 500, Pro 800, Studio 1,600 messages.
 - Cutora's own changes (a whole first cut, or one chat request) undo as one step. The History panel can undo one chat change on its own if nothing was edited after it.
 - Chat can ask for tighter pacing, and it can place a clip of your own on the second video lane.
 - It does not add B-roll on its own, generate video, avatars or voices, or edit speakers separately.

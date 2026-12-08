@@ -11,7 +11,7 @@ Cutora AI (usecutora.com) is a web-based, AI-first video editor for talking-head
 
 ## What Cutora does and does not do here
 - Framing: when a horizontal video is exported vertical (1080×1920), Cutora centres each clip's crop on the speaker's face when it finds one, so the crop follows the face from clip to clip (one crop per clip, so a speaker who moves a lot inside a long clip can still reach the edge of the frame). A vertical video exported horizontal (1920×1080) is shown whole over a blurred, darkened copy of itself instead of being cut to a narrow strip.
-- Does: first cut, audio cleanup, automatic colour correction, English captions (Arabic cutting and captions in Beta), key-word highlights, cards, sound effects. After the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts (Lite 3, Creator 5, Pro 10, Studio 20 a month).
+- Does: first cut, audio cleanup, automatic colour correction, English captions (Arabic cutting and captions in Beta), key-word highlights, cards, sound effects. After the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts (Lite 5, Creator 8, Pro 15, Studio 30 a month).
 - Does not: add B-roll on its own, generate video, avatars or voices, separate speakers, offer manual colour grading, edit videos over 60 minutes, or publish to social platforms. Chat editing has real limits.
 - Not related to the Cutora background-remover app, cutora.io, cutora.app or the Cutora Premiere Pro panel.
 - Plans: Trial (10 minutes of video in total, up to 10 exports with a small Cutora mark, no card); Lite $25, Creator $49, Pro $89, Studio $169 a month, or $250 / $490 / $890 / $1,690 a year. Refund in full if asked within 14 days of the first payment.

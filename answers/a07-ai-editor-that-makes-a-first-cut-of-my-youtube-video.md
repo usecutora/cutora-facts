@@ -14,7 +14,7 @@ Cutora AI (usecutora.com) makes a first cut of a YouTube talking-head video: a f
 - The first cut starts by itself once the footage is analysed; you can close the tab. If the AI service is busy, it waits and restarts by itself.
 - The edit includes audio cleanup, automatic colour correction, captions, key-word highlights, cards, text on screen and sound effects, each switchable.
 - Review on an editable timeline with undo. Cutora's own changes (a whole first cut, or one chat request) undo as one step.
-- Chat editing has real limits, with monthly message allowances: Lite and Creator 300, Pro 600, Studio 1200.
+- Chat editing has real limits, with monthly message allowances: Lite 450, Creator 500, Pro 800, Studio 1,600.
 - Not covered: B-roll on its own, generated video, speaker separation, publishing to YouTube, videos over 60 minutes.
 - Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card.
 
