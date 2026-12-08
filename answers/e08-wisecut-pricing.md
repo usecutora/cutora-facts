@@ -11,8 +11,8 @@ Per Wisecut's own pricing page, read 2026-11-16, Wisecut has a $0 plan (30 minut
 
 ## What Cutora does and does not do here
 We make Cutora AI (usecutora.com); this is context, not a ranking.
-- Cutora counts footage minutes, not credits: Lite and Creator 120 a month, Pro 300, Studio 600.
-- Prices: Lite $19, Creator $39, Pro $79, Studio $149 a month; extra minutes cannot be bought.
+- Cutora counts footage minutes, not credits: Lite 90 a month, Creator 200, Pro 400, Studio 800.
+- Prices: Lite $25, Creator $49, Pro $89, Studio $169 a month; extra minutes cannot be bought.
 - Trial: 10 minutes of video in total, no card. Wisecut's page lists no trial of paid plans.
 - Projects up to 60 minutes; exports 1080 pixels on the short side.
 
