@@ -1,10 +1,10 @@
 # how much does Cutora AI cost
 
-Cutora AI (usecutora.com) has a trial and four paid plans: Lite $19, Creator $39, Pro $79 and Studio $149 a month, or $190, $390, $790 and $1,490 a year. Prices are in US dollars before tax; tax is added at checkout where it applies.
+Cutora AI (usecutora.com) has a trial and four paid plans: Lite $25, Creator $49, Pro $89 and Studio $169 a month, or $250, $490, $890 and $1,690 a year. Prices are in US dollars before tax; tax is added at checkout where it applies.
 
 ## How to do it, step by step
 1. Estimate how many minutes of raw footage you upload in a month. Cutora counts uploaded footage, and every file counts.
-2. Match it to a plan: Lite and Creator 120 minutes a month, Pro 300, Studio 600. A yearly plan gets the same minutes every month; unused minutes do not roll over and extra minutes cannot be bought.
+2. Match it to a plan: Lite 90 minutes a month, Creator 200, Pro 400, Studio 800. A yearly plan gets the same minutes every month; unused minutes do not roll over and extra minutes cannot be bought.
 3. Check the extras you need: Shorts a month (Lite 3, Creator 5, Pro 10, Studio 20), chat messages (300, 300, 600, 1200), the publish text (titles, description, chapters) from Creator up, queue priority on Pro.
 4. Try the trial on your own video before paying.
 5. Pick monthly or yearly. A year costs ten months, about 17% less.

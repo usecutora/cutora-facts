@@ -11,7 +11,7 @@ Yes. Cutora AI (usecutora.com) is in Beta and has a trial that costs nothing: 10
 6. Before you subscribe, download what you need; Cutora's pages do not say what happens to a trial project after you subscribe.
 
 ## What Cutora does and does not do here
-- Trial includes the automatic first cut (pauses and retakes removed), captions, edit by chat or timeline, audio cleanup of the dialogue, zooms, cards, key-word highlights and sounds.
+- Trial includes the automatic first cut (pauses and retakes removed), captions, edit by chat or timeline, audio cleanup of the dialogue, cards, text on screen, key-word highlights and sounds.
 - Deleting a video does not give trial minutes back; a second file in the same project counts too.
 - Exports are 1080 pixels on the short side, same as paid plans. Trial exports can be used commercially, mark included.
 - Limits: trial videos total 10 minutes; one person to camera; no B-roll on its own.
