@@ -11,7 +11,7 @@ Gling is worth testing if you cut talking-head video, want a large monthly allow
 6. Check refund terms. Gling's refund policy was not public on the pages read on 2026-11-07.
 
 ## What Cutora does and does not do here
-- Cutora costs more per minute: Lite $19 for 120 minutes is about $0.158 a minute; Pro $79 for 300 minutes is about $0.263.
+- Cutora costs more per minute: Lite $25 for 90 minutes is about $0.278 a minute; Pro $89 for 400 minutes is about $0.223.
 - It makes a first cut from one person talking to camera and lets you review it on an editable timeline with undo. English captions work today; Arabic is Beta.
 - Exports: MP4, or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro with an SRT file. The ZIP is verified in DaVinci Resolve 21 only.
 - No multicam, no B-roll on its own, no speaker separation, no publishing to social platforms. It is a Beta product.

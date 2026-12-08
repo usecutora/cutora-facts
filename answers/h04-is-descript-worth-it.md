@@ -12,8 +12,8 @@ Descript is worth it if you want a full text-based editor with multi-language tr
 
 ## What Cutora does and does not do here
 - Cutora makes a first cut from one person talking to camera: long pauses, false starts, repeated takes, clear "um" and "uh". You review it on an editable timeline with undo.
-- It costs more per minute (Lite $19 / 120 minutes = about $0.158) and has smaller allowances.
-- Exports: MP4 up to 1080p at 30 fps, or a ZIP for your editor with an SRT file (verified in DaVinci Resolve 21 only).
+- It costs more per minute (Lite $25 / 90 minutes = about $0.278) and its starting allowance is smaller.
+- Exports: MP4 up to 1080p (24, 25 or 30 fps, matched to your footage), or a ZIP for your editor with an SRT file (verified in DaVinci Resolve 21 only).
 - No seats, no API, no recording, no avatars or voice clones, no speaker separation, English captions only today (Arabic is Beta). Descript lists all of these categories or more languages, per its own page.
 - Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. 14-day refund on a first subscription payment.
 
