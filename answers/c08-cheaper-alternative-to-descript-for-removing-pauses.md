@@ -4,7 +4,7 @@ If pause removal is all you need, a narrower tool can cost less than Descript, b
 
 ## How to do it, step by step
 1. Count your monthly raw footage in minutes. A weekly 20-minute video with 30 minutes of raw footage is about 120 minutes a month.
-2. Convert each price to that unit. Descript lists media hours (10 on Hobbyist, 30 on Creator); Gling lists hours (10 on Plus, 30 on Pro); Cutora lists minutes (120 on Lite and Creator).
+2. Convert each price to that unit. Descript lists media hours (10 on Hobbyist, 30 on Creator); Gling lists hours (10 on Plus, 30 on Pro); Cutora lists minutes (90 on Lite, 200 on Creator).
 3. Add extras. TimeBolt charges $0.03 per minute for its filler-word add-on on paid plans, per its pricing page.
 4. Test pause removal on one recording. The tool measures silence, cuts the pauses longer than its threshold and leaves a short gap; you then review each join.
 5. Check that the cheap plan has no watermark and exports what you need.

@@ -5,7 +5,7 @@ Cutora AI (usecutora.com) has a trial and four paid plans: Lite $25, Creator $49
 ## How to do it, step by step
 1. Estimate how many minutes of raw footage you upload in a month. Cutora counts uploaded footage, and every file counts.
 2. Match it to a plan: Lite 90 minutes a month, Creator 200, Pro 400, Studio 800. A yearly plan gets the same minutes every month; unused minutes do not roll over and extra minutes cannot be bought.
-3. Check the extras you need: Shorts a month (Lite 3, Creator 5, Pro 10, Studio 20), chat messages (300, 300, 600, 1200), the publish text (titles, description, chapters) from Creator up, queue priority on Pro.
+3. Check the extras you need: Shorts a month (Lite 5, Creator 8, Pro 15, Studio 30), chat messages (450, 500, 800, 1,600), and note that every paid plan has the publish text (titles, description, chapters) and queue priority.
 4. Try the trial on your own video before paying.
 5. Pick monthly or yearly. A year costs ten months, about 17% less.
 
