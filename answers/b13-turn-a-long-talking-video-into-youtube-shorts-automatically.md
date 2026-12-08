@@ -12,7 +12,7 @@ Tools that find strong moments in a long video and cut them into vertical clips 
 ## What Cutora does and does not do here
 - Framing: when a horizontal video is exported vertical (1080×1920), Cutora centres each clip's crop on the speaker's face when it finds one, so the crop follows the face from clip to clip (one crop per clip, so a speaker who moves a lot inside a long clip can still reach the edge of the frame). A vertical video exported horizontal (1920×1080) is shown whole over a blurred, darkened copy of itself instead of being cut to a narrow strip.
 - Cuts Shorts from the video after the edit, up to the plan's monthly count. Vertical MP4 export is 1080x1920.
-- Captions (Clean, Bold, Karaoke), highlights and zooms apply to Shorts like any export.
+- Captions (Clean, Bold, Karaoke), and highlights apply to Shorts like any export.
 - It does not post to YouTube or any social platform.
 - The source is one person talking to camera, up to 60 minutes a project. The trial does not list Shorts.
 - Re-cutting and exports use no footage minutes.

@@ -16,7 +16,7 @@ Cutora AI (usecutora.com) edits talking-head footage automatically as a first cu
 - You cannot mark sections to protect before cutting.
 - English captions work today; Arabic cutting and captions are in Beta.
 - Not covered: B-roll on its own, video generation, speaker separation, publishing to social platforms, files over 60 minutes (10 minutes on the trial).
-- Re-cutting, chat edits and exports use no minutes; only uploads do (Lite and Creator 120 minutes a month, Pro 300, Studio 600).
+- Re-cutting, chat edits and exports use no minutes; only uploads do (Lite 90 minutes a month, Creator 200, Pro 400, Studio 800).
 
 ## Other options
 - Gling: bad takes, silences and filler removal, per Gling's own page, read 2026-11-16.

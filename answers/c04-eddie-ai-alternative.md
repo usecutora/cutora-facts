@@ -10,11 +10,11 @@ Eddie AI is built around interview-style rough cuts, multicam and a broad set of
 5. Review the removals before export, restore anything wrong, and check the export format your editor needs.
 
 ## What Cutora does and does not do here
-- Handles one person talking to camera, recorded in one session. It makes a first cut (long pauses, false starts, repeated takes, clear "um" and "uh"), cleans audio, corrects colour, adds captions, zooms and on-screen text.
+- Handles one person talking to camera, recorded in one session. It makes a first cut (long pauses, false starts, repeated takes, clear "um" and "uh"), cleans audio, corrects colour, adds captions and on-screen text.
 - Each video file is transcribed from its own audio. It does not line up a second camera or a separate microphone, does not tell speakers apart, does not add B-roll on its own and does not generate video.
 - Export: MP4, or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21 only).
 - English captions work today; Arabic cutting and captions are in Beta.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Eddie AI: per Eddie AI's own page (heyeddie.ai), read 2026-11-16, it turns raw interview-style footage into a rough cut from a story description, syncs multiple cameras, removes filler words, false starts and silences with a review before export, exports to Premiere Pro, Final Cut Pro and DaVinci Resolve, and sells credit packs from $10 for 1,000 credits.

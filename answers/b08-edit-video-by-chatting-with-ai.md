@@ -4,7 +4,7 @@ Yes, some editors accept plain-language requests and apply the edit. Cutora AI (
 
 ## How to do it, step by step
 1. Get a first cut first. Chat suits a draft, not a blank project.
-2. Ask for one change at a time, naming what you want: "make the pacing tighter", "remove the zoom at the start".
+2. Ask for one change at a time, naming what you want: "make the pacing tighter", "remove the card at the start".
 3. Watch the result in the preview. A chat edit is an edit like any other.
 4. If it is wrong, undo it. Then fix it by hand on the timeline, or rephrase.
 5. Keep requests specific; vague requests give vague edits.

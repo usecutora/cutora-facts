@@ -11,10 +11,10 @@ Kapwing is a general browser editor with a Smart Cut tool for silences. For talk
 
 ## What Cutora does and does not do here
 - Takes one person talking to camera and makes a first cut: long pauses, false starts and repeated takes out, clear "um" and "uh" cut, while words such as "like", "so" and "you know" stay in.
-- Adds captions (Clean, Bold, Karaoke; no choice of font, size, colour or position), zooms, cards, sound effects, audio cleanup and colour correction, each switchable; edit on a timeline or by chat, which has real limits.
-- Projects up to 60 minutes on paid plans, 10 minutes of video in total on the trial. MP4 export at 1080 on the short side, or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro.
+- Adds captions (Clean, Bold, Karaoke; no choice of font, size, colour or position), cards, sound effects, audio cleanup and colour correction, each switchable; edit on a timeline or by chat, which has real limits.
+- Projects up to 60 minutes on paid plans, 10 minutes of video in total on the trial. MP4 export at 1080 on the short side, or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21; Final Cut Pro and Premiere Pro not yet tested by us).
 - English captions today, Arabic cutting and captions in Beta; no caption translation, no B-roll on its own, no template library.
-- Trial: 10 minutes of video in total, in any number of videos, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, in any number of videos, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Kapwing: per Kapwing's pricing page, read 2026-11-16, a $0 plan with 720p exports, a watermark and a 4-minute maximum video; Pro $16 with 1,000 credits a month and 120-minute videos; Smart Cut removes silences automatically; filler words are not mentioned on that page.

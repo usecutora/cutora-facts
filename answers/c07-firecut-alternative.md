@@ -11,10 +11,10 @@ FireCut sells plugins for Premiere Pro and DaVinci Resolve plus a browser tool f
 
 ## What Cutora does and does not do here
 - Browser app, nothing to install, tested on desktop Chrome and Edge. For one person talking to camera in one session.
-- First cut: long pauses, false starts and repeated takes removed, clear "um" and "uh" cut. Captions in three styles (Clean, Bold, Karaoke), zooms, cards and sound effects, each switchable; edit on a timeline or by chat, which has real limits.
+- First cut: long pauses, false starts and repeated takes removed, clear "um" and "uh" cut. Captions in three styles (Clean, Bold, Karaoke), cards and sound effects, each switchable; edit on a timeline or by chat, which has real limits.
 - Export: MP4 or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21 only). It is not a plugin and does not run inside your editor.
 - Captions: English today, Arabic in Beta; no caption translation. No B-roll on its own. No public API.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - FireCut: per its pricing page, read 2026-11-14, a 7-day trial on individual plans, Premiere Pro plans from $11 a month, Shorts at $14.50 a month, captions in 50+ languages on the Premiere Pro Pro plan.

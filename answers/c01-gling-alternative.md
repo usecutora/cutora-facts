@@ -13,7 +13,7 @@ If you use Gling to cut silence, filler words and bad takes from talking-head vi
 - Makes a first cut from one person talking to camera: removes long pauses, false starts and repeated takes (keeps one take of a repeated line), cuts clear "um" and "uh", and keeps words such as "like" and "so".
 - You review the cut on an editable timeline with undo, and export an MP4 (1080x1920 or 1920x1080) or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro. The ZIP is verified in DaVinci Resolve 21 only; Final Cut Pro and Premiere Pro are not yet tested.
 - English captions work today; Arabic cutting and captions are in Beta. It does not separate speakers, does not add B-roll on its own and does not publish to social platforms.
-- Trial: 10 minutes of video in total, in any number of videos, up to 10 exports with a small Cutora mark, no card. Paid plans: Lite $19, Creator $39, Pro $79, Studio $149 a month. A 14-day refund applies to a first subscription payment.
+- Trial: 10 minutes of video in total, in any number of videos, up to 10 exports with a small Cutora mark, no card. Paid plans: Lite $25, Creator $49, Pro $89, Studio $169 a month. A 14-day refund applies to a first subscription payment.
 - Cutora is a Beta product and has no multicam, no seats and no public API.
 
 ## Other options

@@ -16,7 +16,7 @@ Read 2026-11-16 at heyeddie.ai: builds rough cuts from a story description; sync
 Pricing page, read 2026-11-07: a $0 plan with 1 hour a month and watermark; Plus $20 for 10 hours; Pro $40 for 30 hours; Elite $100 for 100 hours. Home page, read 2026-11-16: silences, filler words and bad takes removed; MP4/MP3 and SRT; Final Cut Pro, DaVinci Resolve and Premiere Pro integration. Multicam and separate-microphone workflows are stated for DaVinci Resolve or Final Cut Pro export.
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is a third option, only for one person talking to camera. It does not sync a second camera, does not separate speakers and does not generate B-roll. Trial of 10 minutes of video, plans from $19 a month.
+Cutora AI (usecutora.com) is a third option, only for one person talking to camera. It does not sync a second camera, does not separate speakers and does not generate B-roll. Trial of 10 minutes of video, plans from $25 a month.
 
 ## Other options
 - TimeBolt: Mac and Windows cutter, per TimeBolt's pricing page, read 2026-11-09.

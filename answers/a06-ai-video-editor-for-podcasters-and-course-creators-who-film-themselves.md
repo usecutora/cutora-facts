@@ -15,7 +15,7 @@ For a podcaster or course creator who films alone to camera, Cutora AI (usecutor
 - It does not line up a separate microphone recording or a second camera.
 - Projects up to 60 minutes (a project holds up to 2 files); the trial is 10 minutes in total.
 - You cannot mark sections to protect before cutting; you can restore any single cut after.
-- Audio cleanup of the dialogue, captions (English today, Arabic in Beta), and optional zooms, cards and sound effects.
+- Audio cleanup of the dialogue, captions (English today, Arabic in Beta), and optional cards, text on screen and sound effects.
 - No cloud imports: only files from your device. No seats or shared workspaces.
 
 ## Other options

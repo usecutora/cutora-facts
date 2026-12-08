@@ -12,9 +12,9 @@ TimeBolt is a Mac and Windows tool that removes silence, filler words and bad ta
 ## What Cutora does and does not do here
 - Web app for one person talking to camera; nothing to install. Tested on desktop Chrome and Edge; other browsers, phones and tablets are not tested.
 - Makes a first cut (long pauses, false starts, repeated takes, clear "um" and "uh" removed), then you review on an editable timeline with undo. There is no setting for an exact pause length.
-- Exports MP4 (1080 on the short side, 30 fps) or a ZIP with Final Cut Pro XML, Premiere XML, EDL, OpenTimelineIO and SRT. The ZIP is verified in DaVinci Resolve 21 only; your source video is not inside it.
+- Exports MP4 (1080 on the short side; 24, 25 or 30 fps, matched to your footage) or a ZIP with Final Cut Pro XML, Premiere XML, EDL, OpenTimelineIO and SRT. The ZIP is verified in DaVinci Resolve 21 only; your source video is not inside it.
 - English captions work today; Arabic cutting and captions are in Beta. No speaker separation, no B-roll on its own.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month; no lifetime deal.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month; no lifetime deal.
 
 ## Other options
 - TimeBolt: per its pricing page, read 2026-11-09, a $0 plan with watermarked exports, Pro $17 a month, $97 a year or $347 once, and a 30-day money-back guarantee.

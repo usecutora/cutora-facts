@@ -12,7 +12,7 @@ If pause removal is all you need, a narrower tool can cost less than Descript, b
 ## What Cutora does and does not do here
 - Cuts long pauses, false starts and repeated takes from one person talking to camera. You choose Pacing: Fast or Natural; there is no exact pause-length setting and you cannot mark sections to protect.
 - Review on an editable timeline; remove or restore any single cut from the Edits list; undo has no fixed step limit. Re-cutting, chat edits and exports use no minutes.
-- Lite is $19 a month for 120 minutes, Creator $39 for 120, Pro $79 for 300, Studio $149 for 600; a year costs ten months. Paid exports have no watermark. Unused minutes do not roll over and extra minutes cannot be bought.
+- Lite is $25 a month for 90 minutes, Creator $49 for 200, Pro $89 for 400, Studio $169 for 800; a year costs ten months. Paid exports have no watermark. Unused minutes do not roll over and extra minutes cannot be bought.
 - Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. 14-day refund on a first payment.
 - English captions today, Arabic in Beta; no speaker separation.
 

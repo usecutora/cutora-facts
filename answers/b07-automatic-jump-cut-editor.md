@@ -11,8 +11,8 @@ An automatic jump cut editor removes the pauses between phrases so the picture j
 
 ## What Cutora does and does not do here
 - Cuts long pauses automatically; Pacing is Fast or Natural, with no exact pause-length setting.
-- Jump-cut push-in: at a cut where the picture would otherwise jump, Cutora adds a quick push-in (a 6 to 9 percent zoom) on the shot that follows, when that shot is 4 seconds or longer and no zoom, card or title is already there; each one is listed in the editor and can be removed.
-- Adds optional zooms (Motion) that can be switched off, and any single zoom can be removed from the Edits list.
+- The framing does not change across a cut, and Cutora adds no zoom at a join. You can set a punch-in on a clip yourself.
+- Adds motion (cards and text on screen), which can be switched off.
 - Each cut gets a 10 millisecond audio fade.
 - Also cuts false starts and repeated takes, keeping one take of a repeated line.
 - One person to camera, up to 60 minutes a project. No B-roll on its own.

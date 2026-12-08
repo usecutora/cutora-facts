@@ -11,9 +11,9 @@ An AI first cut editor takes a raw recording and returns an edited draft you the
 
 ## What Cutora does and does not do here
 - The first cut starts by itself once footage is analysed, on Cutora's servers; you can close the tab.
-- It adds audio cleanup (loudness set to -14 LUFS on export), automatic colour correction, captions (Clean, Bold or Karaoke), highlights, zooms, cards and sound effects. Each can be switched off.
+- It adds audio cleanup (loudness set to -14 LUFS on export), automatic colour correction, captions (Clean, Bold or Karaoke), highlights, cards, text on screen and sound effects. Each can be switched off.
 - Finish on the timeline with undo, or ask the chat. Chat has real limits and a monthly message allowance (Lite and Creator 300, Pro 600, Studio 1200).
-- Handoff ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (project files, SRT, cut list). Zooms, cards, highlights and effect sounds do not carry over. Verified in DaVinci Resolve 21 only.
+- Handoff ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (project files, SRT, cut list). Cards, text on screen, highlights and effect sounds do not carry over. Verified in DaVinci Resolve 21; Final Cut Pro and Premiere Pro not yet tested by us.
 - Not for: multi-person shoots, B-roll on its own, generated video, videos over 60 minutes.
 
 ## Other options

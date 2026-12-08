@@ -1,6 +1,6 @@
 # tool that turns raw camera footage into an edited YouTube video
 
-Cutora AI (usecutora.com) turns raw talking-to-camera footage into an edited video: pauses, false starts and repeated takes cut, audio cleaned, colour corrected, captions and zooms added. It does not handle multi-camera shoots, B-roll or generated footage.
+Cutora AI (usecutora.com) turns raw talking-to-camera footage into an edited video: pauses, false starts and repeated takes cut, audio cleaned, colour corrected, captions and on-screen text added. It does not handle multi-camera shoots, B-roll or generated footage.
 
 ## How to do it, step by step
 1. Copy the camera file to your computer. Accepted types: MP4, M4V, MOV, WebM, MKV, up to 2 GB per file.
@@ -11,7 +11,7 @@ Cutora AI (usecutora.com) turns raw talking-to-camera footage into an edited vid
 6. Upload to YouTube yourself and write the title and description.
 
 ## What Cutora does and does not do here
-- Picture: 4K and HEVC files are accepted, but every export is 1080 pixels on the short side at 30 fps. Footage at 24, 25 or 60 fps is converted to 30. HDR is converted to standard Rec.709; HDR output is not offered. Phone rotation flags are applied.
+- Picture: 4K and HEVC files are accepted, but every export is 1080 pixels on the short side at 24, 25 or 30 fps, matched to your footage and never above 30 (60 fps footage exports at 30). HDR is converted to standard Rec.709; HDR output is not offered. Phone rotation flags are applied.
 - Each file is transcribed from its own audio; a separate microphone recording or second camera is not lined up with the video.
 - A project holds up to 2 files totalling up to 60 minutes.
 - No B-roll on its own: you can place your own clip on the second video lane by hand or by chat. It does not generate video, avatars or voices.

@@ -15,7 +15,7 @@ Several tools remove pauses and retakes; which fits depends on whether you want 
 - No exact pause-length setting and no way to protect sections before cutting.
 - English captions today; Arabic cutting and captions in Beta.
 - One speaker only; no speaker separation. Up to 60 minutes a project.
-- Trial: 10 minutes of video in total, no card; paid from $19 a month (Lite).
+- Trial: 10 minutes of video in total, no card; paid from $25 a month (Lite).
 
 ## Other options
 - TimeBolt: adjustable silence thresholds and repeat/false-start detection, per TimeBolt's own page, read 2026-11-11.

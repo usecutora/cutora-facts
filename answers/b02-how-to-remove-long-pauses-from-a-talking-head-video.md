@@ -15,7 +15,7 @@ Find the gaps longer than a natural breath, cut them, and keep a small gap so sp
 - Pacing is Fast or Natural. You cannot type an exact pause length, and you cannot mark sections to protect before cutting; you can restore any single cut afterwards.
 - Cuts get a 10 millisecond fade out and in.
 - Only for one person talking to camera. Projects up to 60 minutes (10 minutes on the trial, in total).
-- Exports MP4, or a ZIP with cut points frame-exact at 30 fps for DaVinci Resolve, Final Cut Pro or Premiere Pro (only DaVinci Resolve verified).
+- Exports MP4, or a ZIP with the cut points for DaVinci Resolve, Final Cut Pro or Premiere Pro (only DaVinci Resolve verified).
 
 ## Other options
 - TimeBolt: lets you set "remove silences longer than" (0.5 seconds or higher) and padding, per TimeBolt's own page, read 2026-11-11.

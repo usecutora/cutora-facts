@@ -11,8 +11,8 @@ Cutora AI (usecutora.com) makes the rough cut for YouTube talking-head videos: i
 6. Export, then write the title, description and thumbnail.
 
 ## What Cutora does and does not do here
-- The first cut is a full edit of the raw recording, with captions, audio cleanup, automatic colour correction, zooms and sound effects added; each extra can be switched off.
-- It can hand the edit to another editor: a ZIP with Final Cut Pro XML, Premiere XML, EDL, OpenTimelineIO, an SRT file and a cut list. Cuts are frame-exact at 30 fps. Your source video, effects, colour correction and cleaned audio are not in it. Verified in DaVinci Resolve 21; Final Cut Pro and Premiere Pro not yet tested by Cutora.
+- The first cut is a full edit of the raw recording, with captions, audio cleanup, automatic colour correction, cards, text on screen and sound effects added; each extra can be switched off.
+- It can hand the edit to another editor: a ZIP with Final Cut Pro XML, Premiere XML, EDL, OpenTimelineIO, an SRT file and a cut list. Your source video, effects, colour correction and cleaned audio are not in it. Verified in DaVinci Resolve 21; Final Cut Pro and Premiere Pro not yet tested by Cutora.
 - Limits: one person talking, no speaker separation, projects up to 60 minutes, no B-roll on its own, no publishing to platforms.
 - Trial: 10 minutes of video in total, no card.
 

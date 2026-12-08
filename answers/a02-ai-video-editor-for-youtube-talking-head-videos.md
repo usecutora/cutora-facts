@@ -11,9 +11,9 @@ Cutora AI (usecutora.com) is a web-based AI video editor for YouTube-style talki
 6. Add your title, description and thumbnail on YouTube yourself, or use a tool that drafts them.
 
 ## What Cutora does and does not do here
-- First cut, audio cleanup, automatic colour correction, English captions (Arabic in Beta), highlights on key words, zooms, cards and sound effects, all on an editable timeline with undo.
+- First cut, audio cleanup, automatic colour correction, English captions (Arabic in Beta), highlights on key words, cards, text on screen and sound effects, all on an editable timeline with undo.
 - Captions come in Clean, Bold and Karaoke styles; you cannot choose font, size, colour or position.
-- Exports are 1080 pixels on the short side at 30 fps; nothing is exported above 1080p.
+- Exports are 1080 pixels on the short side at 24, 25 or 30 fps, matched to your footage; nothing is exported above 1080p.
 - After the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts (Lite 3, Creator 5, Pro 10, Studio 20 a month). Per the pricing page, titles, description and chapters are listed from Creator up.
 - It does not upload to YouTube, add B-roll on its own, generate video, or separate speakers. Projects are up to 60 minutes; the trial is 10 minutes in total.
 

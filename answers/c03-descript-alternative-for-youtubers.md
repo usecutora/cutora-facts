@@ -10,11 +10,11 @@ For a YouTuber who talks to camera, the useful Descript alternatives depend on w
 5. Check how it leaves the tool: an MP4 straight to YouTube, or a project file for Premiere Pro, Final Cut Pro or DaVinci Resolve if you add B-roll there.
 
 ## What Cutora does and does not do here
-- First cut for one person talking to camera: long pauses, false starts and repeated takes out, clear "um" and "uh" cut, audio cleaned (loudness set to -14 LUFS), colour corrected, captions (Clean, Bold, Karaoke), zooms and on-screen text, all switchable and editable.
-- Projects up to 60 minutes; exports are 1080 on the short side at 30 fps. It does not add B-roll on its own (you can place your own clip on a second lane) and does not publish to YouTube.
+- First cut for one person talking to camera: long pauses, false starts and repeated takes out, clear "um" and "uh" cut, audio cleaned (loudness set to -14 LUFS), colour corrected, captions (Clean, Bold, Karaoke) and on-screen text, all switchable and editable.
+- Projects up to 60 minutes; exports are 1080 on the short side at 24, 25 or 30 fps, matched to your footage. It does not add B-roll on its own (you can place your own clip on a second lane) and does not publish to YouTube.
 - From the Creator plan the publish text is listed: titles, description and chapters; Shorts are 3, 5, 10 and 20 a month on Lite, Creator, Pro and Studio.
 - English captions work today; Arabic is in Beta. Beta product, single-user accounts.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Plans: Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Plans: Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Descript: Hobbyist $16 or $24 and Creator $24 or $35 per person per month depending on billing, 10 and 30 media hours, per Descript's pricing page, read 2026-11-08.

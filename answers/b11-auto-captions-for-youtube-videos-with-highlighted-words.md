@@ -11,7 +11,7 @@ Generate captions automatically, fix the text, and pick a style that highlights 
 
 ## What Cutora does and does not do here
 - Burns captions into the MP4 in Clean, Bold or Karaoke style, and highlights key words.
-- The ZIP "Export to your editor" holds an SRT with the caption text as plain text, no styling. Zooms, cards and key-word highlights do not carry over.
+- The ZIP "Export to your editor" holds an SRT with the caption text as plain text, no styling. Cards, text on screen and key-word highlights do not carry over.
 - You can edit words and timing, add or delete a caption. You cannot choose font, size, colour or position.
 - Captions are in the language you speak; no translation. English works today, Arabic is in Beta.
 - Cutora does not upload an SRT or the video to YouTube for you.

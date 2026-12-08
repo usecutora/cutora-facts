@@ -11,10 +11,10 @@ There is no single answer: the right tool depends on what you film and where you
 
 ## What Cutora does and does not do here
 - Makes a first cut: removes long pauses, false starts and repeated takes, keeping one take of a repeated line. You review it on an editable timeline with undo.
-- Cleans dialogue audio, corrects colour automatically, adds captions (English today, Arabic in Beta), zooms, on-screen text and sound effects. Each can be switched off.
+- Cleans dialogue audio, corrects colour automatically, adds captions (English today, Arabic in Beta), on-screen text and sound effects. Each can be switched off.
 - Exports MP4 (1080x1920 or 1920x1080) and a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro with an SRT file. Only DaVinci Resolve 21 is verified by Cutora; the other two are not yet tested.
 - Limits: one person talking to camera, no speaker separation, projects up to 60 minutes, no B-roll on its own, chat has real limits, it does not generate video and does not publish to social platforms.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Paid plans: Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Paid plans: Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Gling: removes bad takes, silences and filler words, with timeline export to Premiere, Final Cut Pro and Resolve on paid plans, per Gling's own page, read 2026-11-07.

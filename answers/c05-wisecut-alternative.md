@@ -12,9 +12,9 @@ Wisecut is a prompt-based AI editor that turns long videos into clips and has a 
 ## What Cutora does and does not do here
 - First cut of one person talking to camera: long pauses, false starts and repeated takes removed (one take of a repeated line kept), clear "um" and "uh" cut, with an editable timeline and undo.
 - Before cutting you choose Pacing: Fast or Natural. There is no setting for an exact pause length and you cannot mark sections to protect before cutting.
-- Adds captions, zooms, cards, sound effects, audio cleanup and colour correction, each switchable.
+- Adds captions, cards, sound effects, audio cleanup and colour correction, each switchable.
 - English captions work today; Arabic cutting and captions are in Beta. It does not publish to social platforms, does not add B-roll on its own and is not a clip-finder for long videos.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Wisecut: per Wisecut's own pages, read 2026-11-11, a $0 plan gives 30 minutes a month at 480p; Starter+ is 29 US dollars a month billed monthly or US$279 a year; Clean Edit removes false starts, repeated takes and long pauses; Arabic is not stated on the pages read.

@@ -17,7 +17,7 @@ Wisecut is a prompt-driven AI editor that cuts long videos into clips and has a 
 - Read 2026-11-08: a $0 plan with 60 media minutes a month at 720p; Hobbyist $16 or $24 per person per month with 10 hours; Creator $24 or $35 with 30 hours at up to 4K; Business $50 or $65. It lists 25 transcription languages, Rooms, avatars and voice clones. Refund policy not public on the pricing page.
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is a separate option for one person talking to camera: a first cut in the browser, an editable timeline, English captions today and Arabic in Beta, trial of 10 minutes of video, plans from $19 a month. It has no team seats, no avatars, no recording and no clips-from-long-video finder.
+Cutora AI (usecutora.com) is a separate option for one person talking to camera: a first cut in the browser, an editable timeline, English captions today and Arabic in Beta, trial of 10 minutes of video, plans from $25 a month. It has no team seats, no avatars, no recording and no clips-from-long-video finder.
 
 ## Other options
 - Gling: silence, filler and bad-take removal, per Gling's own page, read 2026-11-16.

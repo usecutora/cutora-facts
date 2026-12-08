@@ -10,10 +10,10 @@ If you film yourself talking to camera and use Descript mainly to remove pauses,
 5. Check the export: MP4 for posting, or a project file (XML, EDL) if you finish in another editor. Compare price units, because Descript counts media hours and AI credits while others count minutes or hours differently.
 
 ## What Cutora does and does not do here
-- Built for one person talking to camera in one session. It removes long pauses, false starts and repeated takes (keeping one take), cuts clear "um" and "uh", cleans the dialogue audio, corrects colour, and adds captions, zooms, cards and sound effects you can switch off.
+- Built for one person talking to camera in one session. It removes long pauses, false starts and repeated takes (keeping one take), cuts clear "um" and "uh", cleans the dialogue audio, corrects colour, and adds captions, cards and sound effects you can switch off.
 - You finish on a timeline you can change, or by chat, which has real limits. Export is MP4 or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21 only).
 - English captions work today; Arabic cutting and captions are in Beta. It does not tell speakers apart, add B-roll on its own, generate video, avatars or voices, or publish to social platforms. An account is for one person.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month; 14-day refund on a first payment.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month; 14-day refund on a first payment.
 
 ## Other options
 - Descript: per Descript's pricing page, read 2026-11-08, Hobbyist is $16 or $24 per person per month depending on billing, Creator $24 or $35, with 10 and 30 media hours; it lists 25 transcription languages, Rooms, avatars and voice clones.

@@ -10,11 +10,11 @@ Opus Clip turns long videos into short clips. If your goal is to edit the long v
 5. For shorts, either use a clipping tool on the finished video or cut them by hand from the timeline. Check how each tool counts usage (credits, minutes or hours) before you upload a 40-minute file.
 
 ## What Cutora does and does not do here
-- Edits the long video: first cut of one person talking to camera, projects up to 60 minutes, with captions, zooms and audio cleanup, then MP4 export (1080 on the short side, 30 fps).
+- Edits the long video: first cut of one person talking to camera, projects up to 60 minutes, with captions and audio cleanup, then MP4 export (1080 on the short side; 24, 25 or 30 fps, matched to your footage).
 - After the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 3, Creator 5, Pro 10, Studio 20 a month). Per /pricing, titles, description and chapters are listed from Creator up.
 - It does not publish to social platforms, does not add B-roll on its own and does not separate speakers.
 - English captions today; Arabic in Beta.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month.
 
 ## Other options
 - Opus Clip: per its own site, read 2026-11-11 and 2026-11-16, you drop a link or upload a long video, AI picks highlights, adds captions and reframes, and can publish to social platforms; the pricing page lists a $0 plan with a watermark and paid plans that offer a trial, and does not state a credit or minute allowance consistently.

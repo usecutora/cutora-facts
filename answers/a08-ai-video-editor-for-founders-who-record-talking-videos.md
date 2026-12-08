@@ -11,7 +11,7 @@ Cutora AI (usecutora.com) is made for founders, teachers, coaches and creators w
 6. Post it yourself; editing tools do not replace your own review before publishing.
 
 ## What Cutora does and does not do here
-- First cut, audio cleanup, automatic colour correction, English captions (Arabic in Beta), highlights, zooms, cards and sound effects; each can be switched off.
+- First cut, audio cleanup, automatic colour correction, English captions (Arabic in Beta), highlights, cards, text on screen and sound effects; each can be switched off.
 - When a line makes a clear claim (a number, a cost or a promise), an Energetic cut opens with a short copy of that line under a title made of its own words; the line is still heard where it belongs.
 - One person talking; no speaker separation, no second-camera sync.
 - An account is for one person: no seats, shared workspaces, client review links or single sign-on. No public API.
