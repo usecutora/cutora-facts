@@ -1,6 +1,6 @@
 # turn a long talking video into YouTube Shorts automatically
 
-Tools that find strong moments in a long video and cut them into vertical clips can do this. Cutora AI (usecutora.com) cuts Shorts from your video in its Publish tab, with a monthly count by plan: Lite 3, Creator 5, Pro 10, Studio 20.
+Tools that find strong moments in a long video and cut them into vertical clips can do this. Cutora AI (usecutora.com) cuts Shorts from your video in its Publish tab, with a monthly count by plan: Lite 5, Creator 8, Pro 15, Studio 30.
 
 ## How to do it, step by step
 1. Edit the long video first so the source is clean.

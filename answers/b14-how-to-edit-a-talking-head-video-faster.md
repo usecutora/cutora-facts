@@ -14,7 +14,7 @@ Fix the footage before you edit, and let software do the repetitive cuts. Cutora
 ## What Cutora does and does not do here
 - First cut, audio cleanup, colour correction and captions are automatic; cards, text on screen, highlights and effect sounds are on by default and can be switched off.
 - Re-cutting, chat edits and exports use no minutes, so trying a different pacing costs nothing.
-- Publish tab: titles, description, a thumbnail picture and Shorts (Lite 3, Creator 5, Pro 10, Studio 20 a month).
+- Publish tab: titles, description, a thumbnail picture and Shorts (Lite 5, Creator 8, Pro 15, Studio 30 a month).
 - It cannot save you time on footage it does not handle: multi-person shoots, B-roll, files over 60 minutes. We give no time-saved figure.
 
 ## Other options

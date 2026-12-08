@@ -1,6 +1,6 @@
 # AI tool that writes YouTube titles and makes a thumbnail and Shorts from my video
 
-Cutora AI (usecutora.com) does all three after the cut: its Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 3, Creator 5, Pro 10, Studio 20 a month). It does not post anything to YouTube.
+Cutora AI (usecutora.com) does all three after the cut: its Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 5, Creator 8, Pro 15, Studio 30 a month). It does not post anything to YouTube.
 
 ## How to do it, step by step
 1. Finish the edit first; titles and Shorts come from the final video.
@@ -11,8 +11,8 @@ Cutora AI (usecutora.com) does all three after the cut: its Publish tab drafts t
 6. Upload and publish on YouTube yourself.
 
 ## What Cutora does and does not do here
-- Publish tab: titles, a description, a thumbnail picture, and Shorts, with monthly Shorts counts by plan (Lite 3, Creator 5, Pro 10, Studio 20).
-- Per the pricing page, the publish text (titles, description and chapters) is listed from the Creator plan up, along with notes and the brief. Lite lists 3 Shorts a month.
+- Publish tab: titles, a description, a thumbnail picture, and Shorts, with monthly Shorts counts by plan (Lite 5, Creator 8, Pro 15, Studio 30).
+- Every paid plan has the publish text (titles, description and chapters), notes and the brief; plans differ by how much you can use. Lite has 5 Shorts a month.
 - It does not publish to social platforms or schedule posts.
 - It does not generate video, avatars or voices. Vertical export is 1080x1920.
 - The trial does not list Shorts or the publish text.

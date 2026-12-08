@@ -10,7 +10,7 @@ Yes, within limits. Cutora AI (usecutora.com) lets you ask its chat for changes 
 5. For a precise cut, split at the playhead (S) and delete (Delete) on the timeline.
 
 ## What Cutora does and does not do here
-- Chat edits are real edits that undo as one step, and they use no footage minutes. Monthly message allowance: Lite and Creator 300, Pro 600, Studio 1200.
+- Chat edits are real edits that undo as one step, and they use no footage minutes. Monthly message allowance: Lite 450, Creator 500, Pro 800, Studio 1,600.
 - Chat has real limits; Cutora's pages do not list every command it can handle, so test a request before depending on it.
 - Before cutting, you cannot mark sections to protect. After cutting, you can remove or restore any single cut from the Edits list.
 - Chat can put a clip of your own on the second video lane; it does not add B-roll on its own.
