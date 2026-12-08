@@ -10,10 +10,10 @@ Descript fits better if you need text-based editing of any video, recording with
 5. Export and check the format your next step needs.
 
 ## What Cutora does and does not do here
-- First cut for one person talking to camera; clear "um" and "uh" cut; audio cleanup to -14 LUFS; colour correction; captions in Clean, Bold or Karaoke styles; zooms, cards and sound effects, each switchable. Timeline plus chat edits, which have real limits.
-- MP4 at 1080 on the short side, 30 fps, or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21 only). Nothing is exported above 1080p.
+- First cut for one person talking to camera; clear "um" and "uh" cut; audio cleanup to -14 LUFS; colour correction; captions in Clean, Bold or Karaoke styles; cards and sound effects, each switchable. Timeline plus chat edits, which have real limits.
+- MP4 at 1080 on the short side (24, 25 or 30 fps, matched to your footage), or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro (verified in DaVinci Resolve 21 only). Nothing is exported above 1080p.
 - English captions today, Arabic in Beta, no caption translation. No recording, no avatars or voices, no seats, no public API, no speaker separation, no B-roll on its own. Beta.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19, Creator $39, Pro $79, Studio $149 a month. 14-day refund on a first payment.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25, Creator $49, Pro $89, Studio $169 a month. 14-day refund on a first payment.
 
 ## Where Descript fits better
 Per Descript's pricing page, read 2026-11-08:

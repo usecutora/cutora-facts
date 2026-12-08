@@ -17,7 +17,7 @@ TimeBolt is a narrow tool: it removes silence, filler words and bad takes from l
 - Pricing page, read 2026-11-08: a $0 plan with 60 media minutes a month at 720p; Hobbyist $16 or $24 per person per month, 10 hours; Creator $24 or $35, 30 hours, 4K export; Business $50 or $65, 40 hours. It lists 25 transcription languages, Rooms, AI speech with voice clones and avatars. Refund policy not public on that page.
 
 ## What Cutora does and does not do here
-Cutora AI (usecutora.com) is a web editor for one person talking to camera, in Beta; it is not a stand-in for either tool. It has no desktop app, no lifetime plan, no seats and no recording. Trial of 10 minutes of video, plans from $19 a month.
+Cutora AI (usecutora.com) is a web editor for one person talking to camera, in Beta; it is not a stand-in for either tool. It has no desktop app, no lifetime plan, no seats and no recording. Trial of 10 minutes of video, plans from $25 a month.
 
 ## Other options
 - Gling: removes silences, filler words and bad takes, per Gling's own page, read 2026-11-16.

@@ -11,9 +11,9 @@ Gling fits better if you want a large monthly hour allowance, stated timeline ex
 
 ## What Cutora does and does not do here
 - One person talking to camera, in one session. First cut: long pauses, false starts and repeated takes removed, clear "um" and "uh" cut; review on a timeline with undo; chat edits with real limits.
-- Export MP4 (1080 on the short side, 30 fps) or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro. Verified in DaVinci Resolve 21 only; Final Cut Pro and Premiere Pro not yet tested by Cutora. Your source video is not in the ZIP.
+- Export MP4 (1080 on the short side; 24, 25 or 30 fps, matched to your footage) or a ZIP for DaVinci Resolve, Final Cut Pro and Premiere Pro. Verified in DaVinci Resolve 21 only; Final Cut Pro and Premiere Pro not yet tested by Cutora. Your source video is not in the ZIP.
 - English captions today, Arabic in Beta. No multicam, no separate-microphone sync, no speaker separation, no B-roll on its own, no seats, no public API.
-- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $19 (120 minutes), Creator $39 (120), Pro $79 (300), Studio $149 (600) a month; a year costs ten months. 14-day refund on a first payment. Beta.
+- Trial: 10 minutes of video in total, up to 10 exports with a small Cutora mark, no card. Lite $25 (90 minutes), Creator $49 (200), Pro $89 (400), Studio $169 (800) a month; a year costs ten months. 14-day refund on a first payment. Beta.
 
 ## Where Gling fits better
 - More footage for the price. Per Gling's pricing page, read 2026-11-07: Plus $20 for 10 hours, Pro $40 for 30 hours, Elite $100 for 100 hours, plus a $0 plan with 1 hour a month and a watermark.
