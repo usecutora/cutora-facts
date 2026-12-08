@@ -11,8 +11,8 @@ Per Gling's own pricing page, read 2026-11-16, Gling has four plans: an entry pl
 
 ## What Cutora does and does not do here
 We make Cutora AI (usecutora.com), so this is a side note, not a ranking.
-- Cutora counts minutes of footage, not hours: Lite and Creator 120 minutes a month, Pro 300, Studio 600.
-- Cutora prices: Lite $19, Creator $39, Pro $79, Studio $149 a month; trial of 10 minutes of video in total, no card.
+- Cutora counts minutes of footage, not hours: Lite 90 minutes a month, Creator 200, Pro 400, Studio 800.
+- Cutora prices: Lite $25, Creator $49, Pro $89, Studio $169 a month; trial of 10 minutes of video in total, no card.
 - Gling's top plan holds far more media than Cutora's Studio; Gling's page also states multicam workflows, which Cutora does not offer.
 - Cutora states a 14-day refund; Gling's refund terms were not public on the pages read on 2026-11-07.
 

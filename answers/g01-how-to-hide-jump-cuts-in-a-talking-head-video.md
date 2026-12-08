@@ -1,6 +1,6 @@
 # how to hide jump cuts in a talking head video
 
-Change the framing at the cut: a small push-in (zoom) on the next shot, a cut to other footage, or a graphic over the join makes a jump cut look deliberate. Cutora AI (usecutora.com) does the push-in for you: at a cut where the picture would otherwise jump, it adds a quick push-in on the shot that follows.
+Change the framing at the cut: a small push-in (zoom) on the next shot, a cut to other footage, or a graphic over the join makes a jump cut look deliberate. Cutora AI (usecutora.com) does not add a push-in at a cut: the framing stays the same, and you can set a punch-in on a clip yourself.
 
 ## How to do it, step by step
 1. Make the cuts first. Remove pauses, false starts and repeated takes, and lock the talking track before you add anything on top.
@@ -10,9 +10,9 @@ Change the framing at the cut: a small push-in (zoom) on the next shot, a cut to
 5. Watch at normal speed. Check that no push-in crops the head or lands on a very short shot, then export.
 
 ## What Cutora does and does not do here
-- Jump-cut push-in: at a cut where the picture would otherwise jump, Cutora adds a quick push-in (a 6 to 9 percent zoom) on the shot that follows, when that shot is 4 seconds or longer and no zoom, card or title is already there; each one is listed in the editor and can be removed.
+- Cutora adds no zoom at a join. You can set a punch-in on a clip yourself.
 - The first cut removes long pauses, false starts and repeated takes, keeping one take of a repeated line; you review every cut on an editable timeline or by chat.
-- Motion (zooms, cards and text on screen) can be switched off for a video.
+- Motion (cards and text on screen) can be switched off for a video.
 - It does not add B-roll on its own; you can add your own clips to the second video lane by hand or by chat.
 - Trial: 10 minutes of video in total, in any number of videos, no card.
 

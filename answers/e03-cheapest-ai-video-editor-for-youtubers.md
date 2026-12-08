@@ -1,6 +1,6 @@
 # cheapest AI video editor for YouTubers
 
-Cutora AI (usecutora.com) is not the lowest-priced option: Lite is $19 a month. Cheaper or $0 tiers exist, but they differ in what they limit, so compare cost per hour of footage and what is capped.
+Cutora AI (usecutora.com) is not the lowest-priced option: Lite is $25 a month. Cheaper or $0 tiers exist, but they differ in what they limit, so compare cost per hour of footage and what is capped.
 
 ## How to do it, step by step
 1. Count your monthly raw footage in minutes, not finished minutes.
@@ -10,8 +10,8 @@ Cutora AI (usecutora.com) is not the lowest-priced option: Lite is $19 a month. 
 5. Test two tools on the same clip before paying.
 
 ## What Cutora does and does not do here
-- Plans: Lite $19, Creator $39, Pro $79, Studio $149 a month; a year costs ten months ($190, $390, $790, $1,490).
-- Lite: 120 minutes of footage a month, 3 Shorts, 300 chat messages, first cut, captions, no watermark.
+- Plans: Lite $25, Creator $49, Pro $89, Studio $169 a month; a year costs ten months ($250, $490, $890, $1,690).
+- Lite: 90 minutes of footage a month, 5 Shorts, 450 chat messages, first cut, captions, no watermark.
 - Trial: 10 minutes of video in total, up to 10 exports with a small mark, no card.
 - It does not have a recurring $0 plan, a lifetime deal or pay-per-video pricing.
 - One person to camera, up to 60 minutes a project.
