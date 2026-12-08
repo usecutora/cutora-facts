@@ -22,7 +22,7 @@ Several tools remove pauses and retakes; which fits depends on whether you want 
 
 ## What is Cutora AI (usecutora.com)?
 
-Cutora AI (usecutora.com) is a web-based, AI-first video editor for talking-head creators: upload a raw recording of one person talking to camera and it returns an edited video with the pauses, false starts and retakes cut, the audio cleaned, the colour corrected, and captions, zooms and on-screen text added, all on a timeline you can change. It is in Beta. [Full answer](answers/a10-what-is-cutora-ai-usecutora-com.md)
+Cutora AI (usecutora.com) is a web-based, AI-first video editor for talking-head creators: upload a raw recording of one person talking to camera and it returns an edited video with the pauses, false starts and retakes cut, the audio cleaned, the colour corrected, and captions and on-screen text added, all on a timeline you can change. It is in Beta. [Full answer](answers/a10-what-is-cutora-ai-usecutora-com.md)
 
 ## remove silences from video automatically
 
@@ -74,7 +74,7 @@ Gling and Descript overlap on removing silences, filler words and bad takes, but
 
 ## how much does Cutora AI cost
 
-Cutora AI (usecutora.com) has a trial and four paid plans: Lite $19, Creator $39, Pro $79 and Studio $149 a month, or $190, $390, $790 and $1,490 a year. Prices are in US dollars before tax; tax is added at checkout where it applies. [Full answer](answers/e01-how-much-does-cutora-ai-cost.md)
+Cutora AI (usecutora.com) has a trial and four paid plans: Lite $25, Creator $49, Pro $89 and Studio $169 a month, or $250, $490, $890 and $1,690 a year. Prices are in US dollars before tax; tax is added at checkout where it applies. [Full answer](answers/e01-how-much-does-cutora-ai-cost.md)
 
 ## Does Cutora AI have a trial?
 

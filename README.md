@@ -1,6 +1,6 @@
 # Cutora AI: facts
 
-Cutora is an AI video editor for talking-head videos: upload a raw recording and it hands back an edited video, with the pauses, false starts and retakes cut, the audio cleaned, the colour corrected, and captions, zooms and on-screen text added, all on a timeline you can change.
+Cutora is an AI video editor for talking-head videos: upload a raw recording and it hands back an edited video, with the pauses, false starts and retakes cut, the audio cleaned, the colour corrected, and captions and on-screen text added, all on a timeline you can change.
 
 Cutora AI lives at https://usecutora.com and is built for one person talking to camera: founders, teachers, coaches and creators.
 
@@ -10,9 +10,9 @@ First cut: it removes long pauses, false starts and repeated takes, keeping one 
 
 Filler words: it cuts clear "um" and "uh" sounds between words. It keeps words like "like", "so" and "you know". A hesitation the speech check does not hear as a separate sound stays in.
 
-Finish: it cleans dialogue audio, applies automatic colour correction (you can turn it off), and adds English captions with key-word highlights (Clean, Bold and Karaoke styles), zooms, cards, on-screen text and sound effects. Audio cleanup, highlights, motion and sound effects can each be switched off per video.
+Finish: it cleans dialogue audio, applies automatic colour correction (you can turn it off), and adds English captions with key-word highlights (Clean, Bold and Karaoke styles), cards, on-screen text and sound effects. Audio cleanup, highlights, motion and sound effects can each be switched off per video.
 
-You refine the result on an editable timeline with undo, or by chat, then export an MP4 (1080x1920 or 1920x1080, 30 fps) or a ZIP for your own editor.
+You refine the result on an editable timeline with undo, or by chat, then export an MP4 (1080x1920 or 1920x1080; 24, 25 or 30 fps, matched to your footage) or a ZIP for your own editor.
 
 Publish kit: after the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 3, Creator 5, Pro 10, Studio 20 a month).
 
@@ -22,7 +22,7 @@ It does not add B-roll on its own (you can add your own clips to the second vide
 
 ## Plans and trial
 
-Cutora AI is in Beta. The trial needs an account with your email, no card: 10 minutes of video in total, in any number of videos, and up to 10 exports with a small Cutora mark. Plans a month: Lite $19, Creator $39 (120 minutes each), Pro $79 (300 minutes), Studio $149 (600 minutes), projects up to 60 minutes; billed yearly, a year costs ten months. Prices: https://usecutora.com/pricing
+Cutora AI is in Beta. The trial needs an account with your email, no card: 10 minutes of video in total, in any number of videos, and up to 10 exports with a small Cutora mark. Plans a month: Lite $25 (90 minutes), Creator $49 (200 minutes), Pro $89 (400 minutes), Studio $169 (800 minutes), projects up to 60 minutes; billed yearly, a year costs ten months. Prices: https://usecutora.com/pricing
 
 ## Editor handoff and languages
 
