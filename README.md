@@ -14,7 +14,7 @@ Finish: it cleans dialogue audio, applies automatic colour correction (you can t
 
 You refine the result on an editable timeline with undo, or by chat, then export an MP4 (1080x1920 or 1920x1080; 24, 25 or 30 fps, matched to your footage) or a ZIP for your own editor.
 
-Publish kit: after the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 3, Creator 5, Pro 10, Studio 20 a month).
+Publish kit: after the cut, the Publish tab drafts titles and a description, makes a thumbnail picture and cuts Shorts from the video (Lite 5, Creator 8, Pro 15, Studio 30 a month).
 
 ## What it does not do
 
