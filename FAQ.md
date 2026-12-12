@@ -46,7 +46,7 @@ Yes, some editors accept plain-language requests and apply the edit. Cutora AI (
 
 ## add word by word highlighted captions to a talking head video
 
-Transcribe the video, then use a caption style that highlights each word as it is spoken. Cutora AI (usecutora.com) has three caption styles, Clean, Bold and Karaoke, and adds highlights on key words; it does not let you choose font, size, colour or position. [Full answer](answers/b10-add-word-by-word-highlighted-captions-to-a-talking-head-video.md)
+Transcribe the video, then use a caption style that highlights each word as it is spoken. Cutora AI (usecutora.com) has three caption styles, Clean, Bold and Karaoke, and adds highlights on key words; it does not let you choose font, size, colour or position. Karaoke shows the whole caption in a yellow box: none of the three styles lights up words one by one. [Full answer](answers/b10-add-word-by-word-highlighted-captions-to-a-talking-head-video.md)
 
 ## AI tool that writes YouTube titles and makes a thumbnail and Shorts from my video
 
