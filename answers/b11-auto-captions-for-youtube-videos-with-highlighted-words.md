@@ -1,6 +1,6 @@
 # auto captions for YouTube videos with highlighted words
 
-Generate captions automatically, fix the text, and pick a style that highlights the spoken word. Cutora AI (usecutora.com) does this with Karaoke, Bold or Clean captions burned into the video, plus an SRT file in its editor export.
+Generate captions automatically, fix the text, and pick a style that highlights the spoken word. Cutora AI (usecutora.com) burns Clean, Bold or Karaoke captions into the MP4 and highlights key words in English captions. Karaoke shows the whole caption in a yellow box: none of the three styles lights up words one by one.
 
 ## How to do it, step by step
 1. Auto-transcribe. YouTube's own auto-captions exist, but they are plain text, not styled highlights.

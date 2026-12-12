@@ -1,6 +1,6 @@
 # add word by word highlighted captions to a talking head video
 
-Transcribe the video, then use a caption style that highlights each word as it is spoken. Cutora AI (usecutora.com) has three caption styles, Clean, Bold and Karaoke, and adds highlights on key words; it does not let you choose font, size, colour or position.
+Transcribe the video, then use a caption style that highlights each word as it is spoken. Cutora AI (usecutora.com) has three caption styles, Clean, Bold and Karaoke, and adds highlights on key words; it does not let you choose font, size, colour or position. Karaoke shows the whole caption in a yellow box: none of the three styles lights up words one by one.
 
 ## How to do it, step by step
 1. Transcribe the audio. Word-level timing is what makes word-by-word highlighting possible.
